@@ -6,8 +6,6 @@ An end-to-end analysis of about 110K order items from the Olist Brazilian e-comm
 
 **Tools:** SQL (SQLite via DB Browser for SQLite), Tableau Public
 
-![Dashboard screenshot](https://github.com/.../Olist%20E-commerce%20Performance.png)
-
 ## Business questions
 
 1. How has revenue grown over time, and which months stand out?
